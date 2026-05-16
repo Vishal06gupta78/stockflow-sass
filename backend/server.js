@@ -20,3 +20,5 @@ app.use('/api/settings', require('./routes/settings'));
 
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
+
+// StockFlow MVP ready
